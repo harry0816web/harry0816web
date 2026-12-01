@@ -1,5 +1,5 @@
 <a href="https://github.com/harry0816web">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=5C3EE8&vCenter=true&width=520&lines=Hey+there%2C+I'm+Harry+%3Ap;3D%2F4D+Scene+Generation;Multimodal+generation;Vision-language+models;Networking+%26+cloud" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=5C3EE8&vCenter=true&width=520&lines=Hey+There%2C+I'm+Harry+%3Ap;3D%2F4D+Scene+Generation;Multimodal+Generation;Vision-Language+Models;Networking+%26+Cloud" alt="Typing intro" />
 </a>
 
 I'm a CS student at **NYCU** in Hsinchu, Taiwan 🇹🇼. Passionate about computer vision, multimodal AI, networking, and building useful tools.
